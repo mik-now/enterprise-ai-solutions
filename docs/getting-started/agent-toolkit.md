@@ -8,7 +8,7 @@ Deploy the Agent Toolkit on a single localhost machine — Kubernetes, platform 
 
 ## Prerequisites
 
-- Ubuntu 22.04 or 24.04 on Intel® Xeon®, with the rest of [Prerequisites](prerequisites.md) met
+- Ubuntu 22.04, 24.04 or 26.04 on Intel® Xeon®, with the rest of [Prerequisites](prerequisites.md) met
 - Enough memory for the two models the install deploys: the default chat model `qwen2-5-coder-14b` and the guardrail model `qwen3guard`
 - `sudo` rights (passwordless is easiest; otherwise Ansible asks for your password at the start of each run)
 - Behind a proxy: the proxy settings in `env/<name>/global_config.yaml` (the file `init` creates)

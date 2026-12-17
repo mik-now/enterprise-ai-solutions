@@ -11,14 +11,15 @@
 existing_kubernetes: ""
 
 # --- Kubernetes Version (one place to change) ---
-kubernetes_version: "1.35.4"
+kubernetes_version: "1.36.5"
 
 # Minimum K8s minor version required by the stack
 # (sidecar containers, Gateway API, KServe v0.17+, Inference Extension)
 kubernetes_minimum_minor_version: 29
 
 # --- Kubespray ---
-kubespray_version: "v2.31.0"
+# release-2.32 head: v2.32.0 fails on ansible-core 2.19 and has no 1.36.5; move to v2.32.1 once tagged.
+kubespray_version: "e7b6b02d6e717d4293a2380d103a1d7670987b5d"
 kubespray_repo: "https://github.com/kubernetes-sigs/kubespray.git"
 # Repo-local path — keeps the host footprint inside the project tree.
 # The installer overrides this at runtime via -e kubespray_dir=<SCRIPT_DIR>/.kubespray

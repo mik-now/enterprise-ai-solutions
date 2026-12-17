@@ -8,7 +8,7 @@ Deploy the full RAG application stack on a single localhost machine — Kubernet
 
 ## Prerequisites
 
-- Ubuntu 22.04 or 24.04, with the rest of [Prerequisites](prerequisites.md) met
+- Ubuntu 22.04, 24.04 or 26.04, with the rest of [Prerequisites](prerequisites.md) met
 - `sudo` rights. Passwordless is easiest; otherwise the installer has Ansible ask for your password at the start of each run. For remote nodes, set `ansible_become_password` in the inventory instead.
 - Behind a proxy: the proxy settings in `env/<name>/global_config.yaml` (the file `init` creates)
 

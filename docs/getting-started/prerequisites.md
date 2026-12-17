@@ -12,6 +12,7 @@ Everything needed before running the Toolkit Manager installer, whether you're d
 |---|---|
 | Ubuntu 22.04 | ✅ Supported |
 | Ubuntu 24.04 | ✅ Supported |
+| Ubuntu 26.04 | ✅ Supported |
 | RHEL 8 / Rocky Linux 8 (x86_64) | ✅ Supported |
 
 **No Docker on cluster nodes.** Kubespray uses containerd and, while installing it, deletes Docker and all its data (`/var/lib/docker`) on any node where Docker is installed. The installer refuses to install onto a node with a `docker.service` unit (for a single-node install, the installer host itself). Back up and uninstall Docker first, or use a different node. See [Node Scaling](../deployment/node-scaling.md#built-into-add-nodes-pre-flight).
@@ -102,7 +103,7 @@ done
 |---|---|---|
 | Python | ≥ 3.11 | Also installs the matching `python<ver>-venv` package |
 | yq | v4.53.2 | [mikefarah/yq](https://github.com/mikefarah/yq) — YAML processor used by the installer |
-| kubectl | v1.35.4 | |
+| kubectl | v1.36.5 | |
 | helm | v3.20.2 | |
 
 > **`git` and `curl` (or `wget`) must already be installed.** Both are preinstalled on most Ubuntu and RHEL images. `configure` downloads the tools with `curl` or `wget`, and `init` uses `git` to clone the external repositories.

@@ -9,7 +9,7 @@ Three ways to deploy Toolkit Manager — single node, multi-node, or an existing
 ## Before you begin
 
 Check [Prerequisites](prerequisites.md). At minimum you need:
-- Ubuntu 22.04/24.04 or RHEL/Rocky Linux
+- Ubuntu 22.04/24.04/26.04 or RHEL/Rocky Linux
 - `git`, and `sudo` rights on the machine running the installer (passwordless is easiest)
 - Internet access
 
@@ -84,7 +84,7 @@ Allow up to an hour on a first install, mostly for downloading container images.
 export KUBECONFIG=$(pwd)/env/local/kubeconfig.yaml
 kubectl get nodes
 # NAME        STATUS   ROLES           AGE   VERSION
-# <your-node> Ready    control-plane   10m   v1.35.4
+# <your-node> Ready    control-plane   10m   v1.36.5
 ```
 
 → Continue to [Deploy a Model](deploy-models.md).

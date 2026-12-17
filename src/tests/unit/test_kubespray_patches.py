@@ -10,7 +10,7 @@ _ROLE = pathlib.Path(__file__).resolve().parents[3] / "roles" / "kubernetes"
 _ENSURE = _ROLE / "tasks" / "kubespray_ensure.yaml"
 # The Kubespray version the fixtures below come from. When kubespray_version
 # moves, check both patches against the new files.
-_KUBESPRAY = "v2.31.0"
+_KUBESPRAY = "e7b6b02d6e717d4293a2380d103a1d7670987b5d"
 _CALICO_RESET = """- name: Reset | get and remove remaining routes set by bird
   shell: set -o pipefail && ip route show proto bird | xargs -i bash -c "ip route del {} proto bird "
   args:
@@ -34,7 +34,7 @@ def test_the_calico_reset_flushes_the_bird_routes_once_patched():
     assert replace(task, patched) == patched
 
 
-# roles/kubernetes/node/templates/kubelet-config.v1beta1.yaml.j2, lines 128-130
+# roles/kubernetes/node/templates/kubelet-config.v1beta1.yaml.j2, lines 138-140
 _KUBELET_ANCHOR = """{% if kubelet_topology_manager_policy is defined %}
 topologyManagerPolicy: {{ kubelet_topology_manager_policy }}
 {% endif %}

@@ -56,14 +56,14 @@ One-time machine setup. Run it once per machine; skip it if the tools below are 
 It makes **permanent** changes, using `sudo`:
 
 - installs Python 3.11 or newer and its `venv` package (Ubuntu 22.04 uses the deadsnakes PPA;
-  Ubuntu 24.04 and RHEL/Rocky use their own packages),
+  Ubuntu 24.04, 26.04 and RHEL/Rocky use their own packages),
 - installs the `en_US.UTF-8` locale,
 - installs `yq`, `kubectl` and `helm` into `/usr/local/bin`. A tool that is already installed is
   left as it is, with a warning to check its version,
 - creates the installer's Python environment in `.venv/`.
 
 It lists these changes and asks `Proceed? [y/N]` first, so it needs a terminal. It takes no options
-(not even `--force`). Supported systems: Ubuntu 22.04 and 24.04, and RHEL-family systems (RHEL,
+(not even `--force`). Supported systems: Ubuntu 22.04, 24.04 and 26.04, and RHEL-family systems (RHEL,
 Rocky, CentOS, AlmaLinux, Fedora). On anything else it stops and asks you to install the tools by
 hand.
 

@@ -312,8 +312,8 @@ The `kubernetes` role uses **Kubespray** (kubernetes-sigs/kubespray) to install 
 
 | Variable | Default | Purpose |
 |----------|---------|---------|
-| `kubernetes_version` | `1.35.4` | Kubernetes release |
-| `kubespray_version` | `v2.31.0` | Pinned Kubespray tag, cloned to `.kubespray/` |
+| `kubernetes_version` | `1.36.5` | Kubernetes release |
+| `kubespray_version` | `release-2.32` commit | Pinned Kubespray tag or commit, cloned to `.kubespray/` |
 | `kubernetes_cni` | `calico` | CNI plugin |
 | `kubernetes_container_manager` | `containerd` | Container runtime |
 | `existing_kubernetes` | `""` | Set to absolute path of a BYO kubeconfig to skip Kubespray entirely |
@@ -429,7 +429,7 @@ A file-level map of this repository and the external inference repo it composes 
 
 | File | Purpose |
 |------|---------|
-| `defaults/main.yaml` | Kubernetes version (`1.35.4`), Kubespray version (`v2.31.0`)/repo, networking CIDRs, CNI (`calico`), container runtime, kubeconfig path, proxy settings. Override any of them in `global_config.yaml`. |
+| `defaults/main.yaml` | Kubernetes version (`1.36.5`), Kubespray version (`release-2.32` commit)/repo, networking CIDRs, CNI (`calico`), container runtime, kubeconfig path, proxy settings. Override any of them in `global_config.yaml`. |
 | `files/generate_reserved_cpus.sh` | CPU pinning script. Delegated to first control-plane node for accurate NUMA detection. |
 | `files/node_preflight_probe.py`, `files/simulate_node_removal.py` | Node checks before Kubespray runs; the placement simulation `remove-node` runs. |
 | `tasks/main.yaml` | The canonical dispatcher: runs `{{ component_action }}.yaml` |

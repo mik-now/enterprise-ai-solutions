@@ -40,7 +40,7 @@ Terms used across this documentation, in alphabetical order.
 
 **KServe.** The Kubernetes model-serving framework that runs the model servers and exposes them as cluster services.
 
-**Kubespray.** The upstream Ansible project used to provision the Kubernetes cluster. The first install clones the pinned release (`kubespray_version`, v2.31.0) into `.kubespray/` with its own Python virtual environment; the installer drives it for the `kubernetes` component.
+**Kubespray.** The upstream Ansible project used to provision the Kubernetes cluster. The first install clones the pinned version (`kubespray_version`, a `release-2.32` commit) into `.kubespray/` with its own Python virtual environment; the installer drives it for the `kubernetes` component.
 
 **Langfuse.** LLM observability (traces, prompts, token usage), deployed whenever LiteLLM is, unless `langfuse_enabled: false`.
 

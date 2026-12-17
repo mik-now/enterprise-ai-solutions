@@ -14,7 +14,7 @@ A complete, self-hosted AI platform: Kubernetes, storage, service mesh, ingress,
 
 ### What do I need before running it?
 
-Ubuntu 22.04/24.04 or RHEL/Rocky Linux, `git`, `sudo` rights (passwordless is easiest), and internet access. Full hardware and software requirements are in [Prerequisites](../getting-started/prerequisites.md).
+Ubuntu 22.04/24.04/26.04 or RHEL/Rocky Linux, `git`, `sudo` rights (passwordless is easiest), and internet access. Full hardware and software requirements are in [Prerequisites](../getting-started/prerequisites.md).
 
 ### Do I need Kubernetes experience?
 

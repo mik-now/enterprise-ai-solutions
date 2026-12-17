@@ -52,7 +52,7 @@ readonly SOLUTIONS_BASE=".solutions.yaml"
 readonly SOLUTIONS_SCHEMA=2
 
 readonly YQ_VERSION="v4.53.2"
-readonly KUBECTL_VERSION="v1.35.4"
+readonly KUBECTL_VERSION="v1.36.5"
 readonly HELM_VERSION="v3.20.2"
 
 # Valid CLI actions.
@@ -356,7 +356,7 @@ Python ≥ 3.11 is required.
   Auto-install:           ./toolkit_manager.sh configure
   Manual Ubuntu 22.04:    sudo add-apt-repository ppa:deadsnakes/ppa
                           sudo apt install python3.11 python3.11-venv python3.11-dev
-  Manual Ubuntu 24.04:    sudo apt install python3 python3-venv python3-dev
+  Manual Ubuntu 24.04+:   sudo apt install python3 python3-venv python3-dev
   Manual RHEL/Rocky:      sudo dnf install python3.11 python3.11-pip
 
 EOF
@@ -431,11 +431,11 @@ _configure_debian() {
             infon "Installing Python 3.11 via deadsnakes (Ubuntu 22.04)"
             _quiet bash -c 'sudo apt-get install -y -qq software-properties-common && sudo add-apt-repository -y ppa:deadsnakes/ppa && sudo apt-get update -qq && sudo apt-get install -y -qq python3.11 python3.11-venv python3.11-dev'
             ;;
-        24.04)
-            infon "Installing Python 3 (Ubuntu 24.04)"
+        24.04|26.04)
+            infon "Installing Python 3 (Ubuntu ${VERSION_ID})"
             _quiet sudo apt-get install -y -qq python3 python3-venv python3-dev
             ;;
-        *) err "Unsupported Ubuntu version: ${VERSION_ID:-?} (supported: 22.04, 24.04)" ;;
+        *) err "Unsupported Ubuntu version: ${VERSION_ID:-?} (supported: 22.04, 24.04, 26.04)" ;;
     esac
 }
 

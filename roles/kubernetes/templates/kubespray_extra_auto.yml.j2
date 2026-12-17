@@ -61,7 +61,7 @@ local_path_provisioner_storage_class: "local-path"
 local_path_provisioner_is_default_storageclass: "{{ _local_path_default | lower }}"
 local_path_provisioner_claim_root: /opt/local-path-provisioner/
 {% endif %}
-# Newer than Kubespray v2.31.0's defaults (critical CVEs fixed); env/<env>/kubespray_extra.yml overrides
+# Newer than Kubespray 2.32's defaults (critical CVEs fixed); env/<env>/kubespray_extra.yml overrides
 local_path_provisioner_version: "0.0.37"
 coredns_version: "1.14.7"
 dnsautoscaler_version: "1.11.0"

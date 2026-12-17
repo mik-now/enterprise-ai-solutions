@@ -49,7 +49,7 @@ The stack is built in **layers**, each on top of the one before. You pick a **ta
 Install the layer you need on one machine with the default settings. The layers below it install with it: `init inference` and `install inference` build layers 1 to 3. The sections below show each layer on its own. The first install takes up to an hour, mostly downloading images.
 
 > [!NOTE]
-> **Prerequisites:** Ubuntu 22.04/24.04 (or RHEL/Rocky Linux), `git`, `sudo` rights (passwordless is easiest), internet access, and at least **32 CPU cores, 64 GB RAM and 300 GB disk** for a small model. Details → [Prerequisites](docs/getting-started/prerequisites.md). Several machines or an existing cluster → [Getting Started](docs/getting-started/quickstart.md).
+> **Prerequisites:** Ubuntu 22.04/24.04/26.04 (or RHEL/Rocky Linux), `git`, `sudo` rights (passwordless is easiest), internet access, and at least **32 CPU cores, 64 GB RAM and 300 GB disk** for a small model. Details → [Prerequisites](docs/getting-started/prerequisites.md). Several machines or an existing cluster → [Getting Started](docs/getting-started/quickstart.md).
 
 ### Prepare the machine
 

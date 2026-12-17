@@ -45,7 +45,7 @@ Set `intel_gpu_plugin_enabled: false` to turn it off.
 
 **Your machine needs:**
 
-- Ubuntu 22.04 or 24.04, or a RHEL-family system (RHEL, Rocky). `configure` refuses other Ubuntu versions.
+- Ubuntu 22.04, 24.04 or 26.04, or a RHEL-family system (RHEL, Rocky). `configure` refuses other Ubuntu versions.
 - Internet access (a proxy is fine — see [Step 2](#step-2-edit-your-settings))
 - `git`, and `sudo` rights (passwordless is easiest; otherwise you are asked for the password)
 - No Docker on the machines that become the cluster: Kubespray removes it ([Prerequisites](../getting-started/prerequisites.md#operating-system))
@@ -56,7 +56,7 @@ Set `intel_gpu_plugin_enabled: false` to turn it off.
 |------|---------|-------|
 | Python | ≥ 3.11 | plus its `venv` package (Ubuntu 22.04 gets it from the deadsnakes PPA) |
 | yq | v4.53.2 | [mikefarah/yq](https://github.com/mikefarah/yq) |
-| kubectl | v1.35.4 | |
+| kubectl | v1.36.5 | |
 | helm | v3.20.2 | |
 | git | any | must already be installed; used to clone the external repos |
 
@@ -168,7 +168,7 @@ You should see one node with `STATUS` `Ready` and `ROLES` `control-plane`:
 
 ```
 NAME       STATUS   ROLES           AGE   VERSION
-<node>     Ready    control-plane   10m   v1.35.4
+<node>     Ready    control-plane   10m   v1.36.5
 ```
 
 Done. Skip to [Step 4](#step-4-verify-everything-works).

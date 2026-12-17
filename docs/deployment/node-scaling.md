@@ -158,7 +158,7 @@ On a rack-scale env (`rack_scale_enabled: true`) the nodes come from `env/<name>
 
 ### Control-plane nodes are not removed
 
-`remove-node` refuses a node listed under `nodes_control_plane`. Every control-plane node is also an etcd member: `remove-node.yml` takes it out of etcd, but [Kubespray's own procedure](https://github.com/kubernetes-sigs/kubespray/blob/v2.31.0/docs/operations/nodes.md#removing-an-etcd-node) also needs `cluster.yml` re-run and `--etcd-servers` checked on every remaining control-plane node, and each node's `nginx-proxy` would keep the removed API server. Kubespray also stops on an even etcd count, and cannot remove the first control-plane node at all.
+`remove-node` refuses a node listed under `nodes_control_plane`. Every control-plane node is also an etcd member: `remove-node.yml` takes it out of etcd, but [Kubespray's own procedure](https://github.com/kubernetes-sigs/kubespray/blob/release-2.32/docs/operations/nodes.md#removing-an-etcd-node) also needs `cluster.yml` re-run and `--etcd-servers` checked on every remaining control-plane node, and each node's `nginx-proxy` would keep the removed API server. Kubespray also stops on an even etcd count, and cannot remove the first control-plane node at all.
 
 ### A node that is already gone (`--node-lost`)
 
@@ -263,4 +263,4 @@ Errors marked `...ignoring` in Kubespray's reset output are expected — for exa
 
 ## External References
 
-- [Kubespray — Adding/replacing a node](https://github.com/kubernetes-sigs/kubespray/blob/v2.31.0/docs/operations/nodes.md) — upstream docs for `scale.yml` and `remove-node.yml`, including the first-control-plane-node limitation this doc summarizes
+- [Kubespray — Adding/replacing a node](https://github.com/kubernetes-sigs/kubespray/blob/release-2.32/docs/operations/nodes.md) — upstream docs for `scale.yml` and `remove-node.yml`, including the first-control-plane-node limitation this doc summarizes
